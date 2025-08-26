@@ -1,0 +1,13 @@
+https://gis.vgsi.com/canaanct/
+https://gis.vgsi.com/bridgeportct/
+https://gis.vgsi.com/brookfieldct/
+https://gis.vgsi.com/fairfieldct/
+https://gis.vgsi.com/monroect/
+https://gis.vgsi.com/newfairfieldct/
+https://gis.vgsi.com/newtownct/
+https://gis.vgsi.com/norwalkct/
+https://gis.vgsi.com/reddingct/
+https://gis.vgsi.com/stamfordct/
+https://gis.vgsi.com/stratfordct/
+https://gis.vgsi.com/trumbullct/
+https://gis.vgsi.com/westportct/

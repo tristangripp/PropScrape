@@ -1,0 +1,23 @@
+# Build artifacts
+bin/
+obj/
+
+# User-specific files created by Visual Studio
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Ignore all CSV outputs except the Monroe example
+*_Properties.csv
+!monroe_Properties.csv
+
+# Project-specific documents not meant for public repo
+example.pdf
